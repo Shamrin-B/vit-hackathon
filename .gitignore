@@ -1,4 +1,14 @@
-# Compiler files
+# Python ignores
+venv/
+__pycache__/
+*.pyc
+
+# Shared / Dotenv
+.env
+.env.*
+!.env.example
+
+# Compiler & Output files
 cache/
 out/
 
@@ -13,8 +23,3 @@ out/
 
 # Docs
 docs/
-
-# Dotenv file
-.env
-.env.*
-!.env.example
